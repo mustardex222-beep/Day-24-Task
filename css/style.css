@@ -1,0 +1,24 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  transition: background-color 0.5s;
+}
+
+.highlight {
+  color: white;
+  background-color: teal;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.happy {
+  background-color: #fff3b0;
+}
+
+.calm {
+  background-color: #caf0f8;
+}
+
+.energetic {
+  background-color: #ffc8dd;
+}
